@@ -87,7 +87,7 @@ Kisaran wajar total klaim setahun sekitar Rp 151 miliar s.d. Rp 172 miliar. Kala
 ## Struktur Folder
 
 ```
-├── Code_terbaru_itb.ipynb   # notebook utama
+├── Code.ipynb   # notebook utama
 ├── Data_Polis.csv           # data profil nasabah
 ├── Data_Klaim.csv           # data klaim
 ├── submission_kaggle.csv    # hasil ramalan Agustus s.d. Desember 2025 (dibuat oleh notebook)
